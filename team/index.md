@@ -29,6 +29,7 @@ Want to [join us](https://velten-group.github.io/join/)?
 {% include section.html %}
 
 ## Alumni
+- Clara Schlitter, MSc Student
 - Fabian Linsenmeier, MSc Student
 - Nikolai Köhler, Postdoc
 - George Pavlidakis, MSc Student
